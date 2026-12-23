@@ -1,6 +1,6 @@
 # Threat Model v1.0
 
-**Author:** Role E Group 8 Member(Security & Verification)
+**Author:** Role E (Security & Verification)
 **Date:** 2026-02-07
 
 ## 1. Introduction
